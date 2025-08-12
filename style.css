@@ -1,0 +1,42 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #1860e6;
+  padding: 10px;
+}
+
+form {
+  background: rgb(234, 241, 255);
+  padding: 40px;
+  max-width: 400px;
+  margin: auto;
+  border-radius: 8px;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  
+}
+
+button {
+  background: #28a745;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.error {
+  color: red;
+  font-size: 14px;
+}
+
+.success {
+  color: green;
+  font-size: 16px;
+  margin-top: 10px;
+}
